@@ -2,3 +2,4 @@
 * [Apice all'indietro con tastiera italiana osx](apiceIndietro)
 * [Sricam](sriCam)
 * [Rinominare immagini docker](rinominareImmaginiDocker)
+* [downgrade synology dsm](downgradeDSM)
